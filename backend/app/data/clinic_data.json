@@ -1,0 +1,33 @@
+{
+  "clinic_name": "Demo Health Clinic",
+  "clinic_timings": "Monday to Saturday, 9 AM to 8 PM",
+  "address": "Demo Health Clinic, Main Road, Jamshedpur",
+  "contact_number": "9876543210",
+  "fees": {
+    "general_consultation": "500",
+    "specialist_consultation": "800"
+  },
+  "doctor_schedule": {
+    "Dr. Sharma": {
+      "department": "General Physician",
+      "available_days": "Monday to Friday",
+      "available_time": "11 AM to 2 PM"
+    },
+    "Dr. Mehta": {
+      "department": "Dentist",
+      "available_days": "Monday, Wednesday, Friday",
+      "available_time": "4 PM to 7 PM"
+    },
+    "Dr. Khan": {
+      "department": "Dermatologist",
+      "available_days": "Tuesday, Thursday, Saturday",
+      "available_time": "12 PM to 3 PM"
+    }
+  },
+  "report_generation": {
+    "blood_test": "Same day by 6 PM",
+    "xray": "Within 2 hours",
+    "mri": "Next day",
+    "urine_test": "Same day by 5 PM"
+  }
+}
